@@ -1,0 +1,58 @@
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header using Flexbox -->
+  <header class="navbar">
+    <div class="logo">MyPortfolio</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section using Flexbox -->
+    <section id="about" class="hero">
+      <div class="hero-content">
+        <h1>Hi, I'm Alex Doe</h1>
+        <p>Full-Stack Web Developer building clean, responsive, and user-friendly web applications.</p>
+        <a href="#projects" class="btn">View My Work</a>
+      </div>
+    </section>
+
+    <!-- Projects Section using CSS Grid -->
+    <section id="projects" class="projects-section">
+      <h2>Featured Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <h3>E-Commerce App</h3>
+          <p>A full-stack shopping platform built with modern web technologies and responsive design.</p>
+        </article>
+        <article class="project-card">
+          <h3>Task Manager</h3>
+          <p>A productivity tool featuring drag-and-drop task boards and real-time updates.</p>
+        </article>
+        <article class="project-card">
+          <h3>Weather Dashboard</h3>
+          <p>A dynamic weather forecast app integrating third-party REST APIs and clean UI.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact" class="footer">
+    <p>&copy; 2026 Alex Doe. Built with Semantic HTML5, Flexbox &amp; CSS Grid.</p>
+  </footer>
+</body>
+</html>
